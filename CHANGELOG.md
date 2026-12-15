@@ -4,6 +4,15 @@ All notable changes to the **pioarduino IDE** VSCode extension are documented in
 
 ---
 
+## [1.4.11] - 2026-12-15
+
+### 🐛 Bug Fix
+
+- **Project-specific clangd paths** - Keep clangd compilation database and query-driver
+  paths within the active project's PlatformIO core directory.
+
+---
+
 ## [1.4.10] - 2026-11-28
 
 ### 🐛 Update
@@ -37,6 +46,14 @@ All notable changes to the **pioarduino IDE** VSCode extension are documented in
 ### 🐛 Security Update
 
 - **Update dep pioarduino-node-helpers** - Update npm WS v8.22.1 in helper
+
+---
+
+## [1.4.6] - 2026-10-28
+
+### 🐛 Bug Fix
+
+- **Project configuration changes** - Changes in workspace in inactive project config does not switch project. Issue 117
 
 ---
 
