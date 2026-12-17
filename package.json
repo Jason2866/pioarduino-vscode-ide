@@ -1,6 +1,6 @@
 {
   "name": "pioarduino-ide",
-  "version": "1.4.11",
+  "version": "1.4.12",
   "icon": "assets/images/pioarduino-128x128.png",
   "publisher": "pioarduino",
   "engines": {
@@ -1088,9 +1088,8 @@
   },
   "dependencies": {
     "fs-plus": "~3.1.1",
-    "pioarduino-node-helpers": "~12.7.1",
-    "pioarduino-vscode-debug": "~1.2.1",
-    "tar": "^7.5.22"
+    "pioarduino-node-helpers": "~12.8.0",
+    "pioarduino-vscode-debug": "~1.2.1"
   },
   "devDependencies": {
     "@babel/core": "^7.29.0",

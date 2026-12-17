@@ -4,6 +4,19 @@ All notable changes to the **pioarduino IDE** VSCode extension are documented in
 
 ---
 
+## [1.4.12] - 2026-12-17
+
+### 🐛 Update
+
+- **Update dep pioarduino-node-helpers** - Updated from `~12.7.1` to `~12.8.0`
+
+### 🔒 Security
+
+- **tar updated to 8.1.9** - `pioarduino-node-helpers` 12.8.0 updates its `tar` dependency from `~7.5.22` to `~8.1.9`, which fixes the known `tar` advisories (symlink extraction-escape and denial-of-service issues)
+- **Removed unused direct `tar` dependency** - The extension never used its own `tar` dependency, and its pin kept a vulnerable `tar` 7.x installed
+
+---
+
 ## [1.4.11] - 2026-12-15
 
 ### 🐛 Bug Fix
