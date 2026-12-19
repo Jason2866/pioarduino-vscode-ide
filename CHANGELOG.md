@@ -4,6 +4,22 @@ All notable changes to the **pioarduino IDE** VSCode extension are documented in
 
 ---
 
+## [1.4.13] - 2026-12-19
+
+### ✨ New Features
+
+- **ESP32 RISC-V trace** - Updated `pioarduino-vscode-debug` from `~1.2.1` to `~1.3.4`. On ESP32-C5, ESP32-C6, ESP32-S31 and other RISC-V chips with trace support, you can capture instruction trace through OpenOCD (loop and stream mode), then decode and inspect it without leaving VS Code: the **ESP32 Trace** view in the Run and Debug sidebar, a Trace Inspector with call history, profile (flame graph), statistics and fault origin, and `Trace:` commands. Live capture needs OpenOCD v0.12.0-esp32-20261216 or newer and firmware built with `CONFIG_ESP_RISCV_TRACE_ENABLE` and `CONFIG_ESP_RISCV_TRACE_OPENOCD`. Settings are under `platformio-debug.trace.*`; `platformio-debug.trace.enabled` hides the view.
+- **Debug and trace commands without a PlatformIO project** - Trace commands such as *Open Capture in Inspector* also work in a folder without `platformio.ini`, for example to inspect a capture someone sent you.
+
+### 🐛 Bug Fixes (pioarduino-vscode-debug)
+
+- **Stopping a debug session no longer crashes the adapter** when GDB takes longer than a second to exit; GDB, OpenOCD and PlatformIO are ended together, so the next session can start right away.
+- **Restart** no longer shows a stopped state while the target is still running to `app_main`.
+- **A failed debugger start no longer hangs**: the launch fails with GDB's error message.
+- **Pause and continue** work after the selected FreeRTOS task has ended.
+
+---
+
 ## [1.4.12] - 2026-12-17
 
 ### 🐛 Update
