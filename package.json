@@ -601,6 +601,10 @@
         {
           "command": "platformio-debug.diagnostics.clearLog",
           "when": "debugType == platformio-debug"
+        },
+        {
+          "command": "platformio-debug.trace.openLocation",
+          "when": "false"
         }
       ],
       "view/item/context": [

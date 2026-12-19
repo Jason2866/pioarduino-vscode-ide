@@ -78,6 +78,12 @@ class PlatformIOVSCodeExtension {
       return;
     }
 
+    // Debug and trace commands need neither PlatformIO Core nor a project (for
+    // example to inspect a trace capture). Register them before the Core check:
+    // VS Code activates the extension when one of them is run, and runs the
+    // command as soon as activate() returns, without waiting for the check.
+    this.initDebug();
+
     this.pioHome = new PIOHome();
     this.pioTerm = new PIOTerminal();
     this.subscriptions.push(this.pioHome, this.pioTerm);
@@ -135,7 +141,6 @@ class PlatformIOVSCodeExtension {
       }),
     );
 
-    this.initDebug();
     this.projectManager = new ProjectManager();
     this.subscriptions.push(this.projectManager);
 
