@@ -4,6 +4,17 @@ All notable changes to the **pioarduino IDE** VSCode extension are documented in
 
 ---
 
+## [1.4.14] - 2026-12-22
+
+### 🐛 Bug Fixes (pioarduino-vscode-debug)
+
+- **Updated `pioarduino-vscode-debug` from `~1.3.4` to `~1.3.5`.**
+- **Ready for the new pioarduino core debugger messages.** pioarduino core is changing its debugger messages from the `PlatformIO:` prefix to `pioarduino:`, for example *"pioarduino: Initialization completed"*. The debugger now recognises both, so debugging keeps working with older and newer cores.
+- **No more deprecation warning for `set target-async`** at the start of every debug session.
+- **The output channels are now called "pioarduino Debug Diagnostics" and "pioarduino Debug Trace"** instead of "PlatformIO Debug Diagnostics" and "PlatformIO Debug Trace".
+
+---
+
 ## [1.4.13] - 2026-12-19
 
 ### ✨ New Features
